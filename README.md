@@ -53,13 +53,6 @@ ecommerce-bi-system/
 └── README.md
 ```
 
-## 👨‍💻 Author
-
-**Yash Chaudhary**
-- GitHub: [@yash752-stack](https://github.com/yash752-stack)
-- LinkedIn: [Yash Chaudhary](https://linkedin.com/in/yash-chaudhary-9b1225259)
-- Email: 22uec147@lnmiit.ac.in
-
 ## 📝 Resume Bullet Point
 ```
 E-Commerce Business Intelligence System | SQL, Python, SQLite
