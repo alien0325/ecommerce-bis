@@ -1,6 +1,5 @@
 -- ============================================================================
 -- E-COMMERCE BUSINESS INTELLIGENCE - ADVANCED SQL QUERIES
--- Author: Yash Chaudhary
 -- 50+ Production-Ready SQL Queries for Business Analytics
 -- ============================================================================
 
